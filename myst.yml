@@ -1,6 +1,6 @@
 version: 1
 extends:
-- nexus.yml
+- ./brand/brand.yml
 
 project:
   id: impact-scholars-home
@@ -14,7 +14,7 @@ project:
     spec: https://mystmd.org/spec
 
   plugins:
-  - plugins/paper-gallery.mjs
+  - https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/94221897abe3663a81f2e44c492807012b657e7b/plugins/gallery.mjs
   toc:
   - title: Home
     file: pages/index.md
@@ -42,8 +42,10 @@ project:
       file: pages/tutorials/conda-tutorial.md
 
 site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%402.1.1/book-theme.zip
   options:
     hide_toc: false
+    hide_breadcrumbs: true
     style: static/custom.css
     favicon: static/logos/favicon.ico
   parts:

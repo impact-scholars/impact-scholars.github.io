@@ -7,6 +7,6 @@ description: Research publications from the 2023 Impact Scholars Program
 
 Featured research from scholars participating in our 2023 program.
 
-::: {paper-cards}
-:subset: 2023
+:::{paper-cards}
+:edition: climatematch-2023
 :::
