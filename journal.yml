@@ -1,0 +1,25 @@
+name: Neuromatch Impact Scholars Program
+url: https://impact-scholars.github.io
+
+id_sentinel: isp-micropublication-template
+id_pattern: "^(isp-[a-z0-9-]+-\\d{4}-[a-z0-9-]+|isp-2026-longitudinal-subtyping-ppmi|isp-2026-teacher-residuals-recovery|isp-micropublication-decisive-times|burned-area-argentina-patagonia|oceanic-oscillations-and-congo-river-basin-climatology|land-cover-change-tropical-agriculture|observing-ecco-model-vs-tide-gauges-affected-by-hurricane-maria|cloud-ndvi-patterns-east-africa|enso-upwelling-northwest-africa|enso-climate-pacific-region|precipitation-extreme-events-india|enso-iod-monsoon-indonesia-australia)$"
+
+typst_template: https://github.com/impact-scholars/isp-lapreprint-typst/archive/31c0090290a8d842b6c868eb16d44d0ac7f99765.zip
+
+preview:
+  provider: artifact
+
+zenodo:
+  community: neuromatch
+  description_blurb: >-
+    This micropublication was created as part of the Neuromatch Impact Scholars Program.
+
+checks:
+  - id: authors-exist
+  - id: abstract-exists
+  - id: keywords-defined
+  - id: valid-project-config
+  - id: valid-page-frontmatter
+  - id: math-renders
+  - id: reference-target-resolves
+  - id: bib-file-exists

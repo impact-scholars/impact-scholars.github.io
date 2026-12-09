@@ -1,0 +1,9 @@
+version: 1
+
+project:
+  subject: Micropublication
+  venue: Neuromatch Impact Scholars Program 2026-2027
+  license: CC-BY-4.0
+  open_access: true
+  funding: |
+    Impact Scholars Program
