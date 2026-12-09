@@ -1,6 +1,3 @@
-# The papers listed on the journal website. Each location is the paper's repository on GitHub.
-# https://scholar.nexus/oaktree-sapling/reference/files#file-registry
-# The 2025 cohort (edition isp-micropublication-2025).
 - id: isp-2026-longitudinal-subtyping-ppmi
   location: impact-scholars/2026-longitudinal-subtyping-ppmi
 - id: isp-2026-teacher-residuals-recovery
@@ -25,7 +22,6 @@
   location: impact-scholars/yegarmina-2026-coupling-predict-choice
 - id: isp-yilmaz-2026-connectivity-memory-load
   location: impact-scholars/yilmaz-2026-connectivity-memory-load
-# The Climatematch 2023 cohort, still built by the old system.
 - id: burned-area-argentina-patagonia
   location: impact-scholars/barrionuevo-2023-burned-area-patagonia
 - id: oceanic-oscillations-and-congo-river-basin-climatology

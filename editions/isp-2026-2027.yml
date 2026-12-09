@@ -1,7 +1,5 @@
 version: 1
 
-# The 2026-2027 cohort. Repositories are named isp-2026-2027-<group-name>.
-# https://scholar.nexus/oaktree-sapling/reference/files#file-editions
 project:
   subject: Micropublication
   venue: Neuromatch Impact Scholars Program 2026-2027

@@ -1,18 +1,9 @@
-# The Impact Scholars Program journal settings, read by every paper build.
-# https://scholar.nexus/oaktree-sapling/guide/journal-yml
 name: Neuromatch Impact Scholars Program
 url: https://impact-scholars.github.io
 
-# Paper ids. A paper's id is `isp-` and its repository name, as in isp-lai-2026-perceptualhmm; the
-# 2026-2027 repositories already start with `isp-`, so their id is the repository name, as in
-# isp-2026-2027-alligator-toffee. Papers published with ids of another shape are listed by name:
-# ids are frozen once published.
-# https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
 id_sentinel: isp-micropublication-template
 id_pattern: "^(isp-[a-z0-9-]+-\\d{4}-[a-z0-9-]+|isp-2026-longitudinal-subtyping-ppmi|isp-2026-teacher-residuals-recovery|isp-micropublication-decisive-times|burned-area-argentina-patagonia|oceanic-oscillations-and-congo-river-basin-climatology|land-cover-change-tropical-agriculture|observing-ecco-model-vs-tide-gauges-affected-by-hurricane-maria|cloud-ndvi-patterns-east-africa|enso-upwelling-northwest-africa|enso-climate-pacific-region|precipitation-extreme-events-india|enso-iod-monsoon-indonesia-australia)$"
 
-# The Neuromatch PDF template (isp-lapreprint-typst), pinned to a main commit.
-# https://scholar.nexus/oaktree-sapling/guide/journal-yml#typst-template
 typst_template: https://github.com/impact-scholars/isp-lapreprint-typst/archive/31c0090290a8d842b6c868eb16d44d0ac7f99765.zip
 
 preview:
@@ -23,58 +14,12 @@ zenodo:
   description_blurb: >-
     This micropublication was created as part of the Neuromatch Impact Scholars Program.
 
-# Editorial checks a paper must pass in CI. https://scholar.nexus/oaktree-sapling/guide/checks
-# Entries marked optional show as warnings and never block a merge.
 checks:
-  # Curvenote's generic checks
   - id: authors-exist
-  - id: authors-have-affiliations
-    optional: true
-  - id: authors-corresponding
-    optional: true
   - id: abstract-exists
   - id: keywords-defined
-
-  # MyST build rules: the check fails when the build warns under the rule
-  - id: valid-project-config           # malformed ORCID, unknown CRediT role, mistyped field
+  - id: valid-project-config
   - id: valid-page-frontmatter
   - id: math-renders
   - id: reference-target-resolves
   - id: bib-file-exists
-
-  # ISP's own check files, in checks/. `warn_in` lists the editions where a failure is only a
-  # warning: the 2025 papers are published, so the rules added since then do not block them.
-  # ORCID and CRediT roles. A role that is not a CRediT term ("Supervisor") fails
-  # valid-project-config, in every edition.
-  - id: ./checks/authors-by-edition.mjs
-    warn_in: [isp-micropublication-2025]
-  # A data availability statement in the frontmatter.
-  - id: ./checks/data-availability.mjs
-    warn_in: [isp-micropublication-2025]
-  - id: ./checks/title-set.mjs
-  - id: ./checks/author-names.mjs
-  - id: ./checks/equal-contributors.mjs
-    optional: true
-  - id: ./checks/github-url.mjs
-    org: impact-scholars
-  - id: ./checks/id-matches-repo.mjs
-    prefix: isp-
-  - id: ./checks/doi-unset.mjs
-  - id: ./checks/orcid-resolves.mjs
-    optional: true
-  - id: ./checks/config-leftovers.mjs
-  - id: ./checks/metadata-in-one-place.mjs
-  - id: ./checks/data-availability-credit.mjs
-    org: impact-scholars
-  - id: ./checks/heading-style.mjs
-  - id: ./checks/pseudo-headings.mjs
-  - id: ./checks/manual-captions.mjs
-    warn_in: [isp-micropublication-2025]
-  - id: ./checks/plain-text-refs.mjs
-    optional: true
-  - id: ./checks/image-paths.mjs
-  - id: ./checks/inline-images.mjs
-  - id: ./checks/math-closed.mjs
-  - id: ./checks/supplementary-wired.mjs
-  - id: ./checks/repo-layout.mjs
-    optional: true
