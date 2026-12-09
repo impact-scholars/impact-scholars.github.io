@@ -1,7 +1,6 @@
 {
-  "name": "journal-site",
+  "name": "impact-scholars-gallery",
   "private": true,
-  "description": "The journal website's build dependencies: mystmd, and js-yaml for the paper-cards plugin. The plugin and theme versions are in myst.yml.",
   "dependencies": {
     "js-yaml": "^4.1.0",
     "mystmd": "^1.15.0"

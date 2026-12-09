@@ -4,7 +4,7 @@ The journal repository of the Neuromatch Impact Scholars Program, built with [oa
 
 **Live site:** https://impact-scholars.github.io/
 
-The **Journal site** workflow builds the site and deploys it to GitHub Pages on every push to `main`. The papers it lists are in `registry/papers.yml`; each edition page shows the papers whose own `myst.yml` sets that edition.
+The site deploys on every push to `main`. The papers are listed in `registry/papers.yml`.
 
 ## Run it locally
 

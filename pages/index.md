@@ -34,7 +34,7 @@ Neuroscience and climate science.
 
 :::{card} 2024 Edition
 :link: impact-scholars/impact-scholars-2024.md
-Neuroscience, deep learning and climate science.
+Neuroscience and climate science.
 :::
 
 :::{card} 2023 Edition
@@ -49,6 +49,8 @@ Computational tools for climate science.
 Latest papers
 
 ## From the 2025 edition
+
+% Written by hand: the paper-cards gallery has no option to show only some papers.
 
 ::::{grid} 1 1 2 3
 
