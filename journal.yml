@@ -22,4 +22,39 @@ checks:
   - id: valid-page-frontmatter
   - id: math-renders
   - id: reference-target-resolves
+  - id: authors-have-affiliations
+    optional: true
+  - id: authors-corresponding
+    optional: true
   - id: bib-file-exists
+  - id: ./checks/authors-by-edition.mjs
+    warn_in: [isp-micropublication-2025]
+  - id: ./checks/data-availability.mjs
+    warn_in: [isp-micropublication-2025]
+  - id: ./checks/title-set.mjs
+  - id: ./checks/author-names.mjs
+  - id: ./checks/equal-contributors.mjs
+    optional: true
+  - id: ./checks/github-url.mjs
+    org: impact-scholars
+  - id: ./checks/id-matches-repo.mjs
+    prefix: isp-
+  - id: ./checks/doi-unset.mjs
+  - id: ./checks/orcid-resolves.mjs
+    optional: true
+  - id: ./checks/config-leftovers.mjs
+  - id: ./checks/metadata-in-one-place.mjs
+  - id: ./checks/data-availability-credit.mjs
+    org: impact-scholars
+  - id: ./checks/heading-style.mjs
+  - id: ./checks/pseudo-headings.mjs
+  - id: ./checks/manual-captions.mjs
+    warn_in: [isp-micropublication-2025]
+  - id: ./checks/plain-text-refs.mjs
+    optional: true
+  - id: ./checks/image-paths.mjs
+  - id: ./checks/inline-images.mjs
+  - id: ./checks/math-closed.mjs
+  - id: ./checks/supplementary-wired.mjs
+  - id: ./checks/repo-layout.mjs
+    optional: true
