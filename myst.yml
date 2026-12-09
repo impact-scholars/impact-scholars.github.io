@@ -29,17 +29,8 @@ project:
       file: pages/impact-scholars/impact-scholars-2023.md
   - title: How to Participate
     file: pages/submission-guidelines.md
-  - title: Tutorials
-    file: pages/tutorials.md
-    children:
-    - title: ISP Tutorial
-      file: pages/tutorials/ISP-intro.md
-    - title: Why MyST?
-      file: pages/tutorials/why-myst.md
-    - title: MyST - A Deeper Dive
-      file: pages/tutorials/myst-deeper.md
-    - title: Conda/Mamba Tutorial
-      file: pages/tutorials/conda-tutorial.md
+  - title: Writing your paper
+    file: pages/writing-your-paper.md
 
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%402.1.1/book-theme.zip
