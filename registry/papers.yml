@@ -22,12 +22,64 @@
   location: impact-scholars/yegarmina-2026-coupling-predict-choice
 - id: isp-yilmaz-2026-connectivity-memory-load
   location: impact-scholars/yilmaz-2026-connectivity-memory-load
+- id: isp-al-rahman-2025-choice-prediction-neurons
+  location: impact-scholars/al-rahman-2025-choice-prediction-neurons
+- id: isp-banimahdi-dehkordi-2025-eeg-motor-imagery
+  location: impact-scholars/banimahdi-dehkordi-2025-eeg-motor-imagery
+- id: isp-bidwai-2025-humid-heatwaves-india
+  location: impact-scholars/bidwai-2025-humid-heatwaves-india
+- id: isp-chen-2025-relational-transfer-learning
+  location: impact-scholars/chen-2025-relational-transfer-learning
+- id: isp-cyriac-2025-midbrain-pupil-contrast
+  location: impact-scholars/cyriac-2025-midbrain-pupil-contrast
+- id: isp-dandawate-2025-cebra-bci-ecog
+  location: impact-scholars/dandawate-2025-cebra-bci-ecog
+- id: isp-galves-2025-rice-yield-cnn-gru
+  location: impact-scholars/galves-2025-rice-yield-cnn-gru
+- id: isp-hassanzadeh-2025-rnn-reaching-dynamics
+  location: impact-scholars/hassanzadeh-2025-rnn-reaching-dynamics
+- id: isp-karakoc-2025-matching-law-transformers
+  location: impact-scholars/karakoc-2025-matching-law-transformers
+- id: isp-muhammad-2025-multitask-rnn-motifs
+  location: impact-scholars/muhammad-2025-multitask-rnn-motifs
+- id: isp-muratore-2025-bio-connectivity-rl
+  location: impact-scholars/muratore-2025-bio-connectivity-rl
+- id: isp-oner-2025-face-house-thresholds
+  location: impact-scholars/oner-2025-face-house-thresholds
+- id: isp-park-2025-emotion-recognition-llms
+  location: impact-scholars/park-2025-emotion-recognition-llms
+- id: isp-pezeshki-2025-segmentation-cancer-classification
+  location: impact-scholars/pezeshki-2025-segmentation-cancer-classification
+- id: isp-sahu-2025-autism-rest-task-fmri
+  location: impact-scholars/sahu-2025-autism-rest-task-fmri
+- id: isp-sanaaee-2025-gnn-lstm-working-memory
+  location: impact-scholars/sanaaee-2025-gnn-lstm-working-memory
+- id: isp-shakiba-2025-bio-inspired-rnn
+  location: impact-scholars/shakiba-2025-bio-inspired-rnn
+- id: isp-shao-2025-gender-bias-medical-llms
+  location: impact-scholars/shao-2025-gender-bias-medical-llms
+- id: isp-sonntag-2025-heatwave-wildfire-africa
+  location: impact-scholars/sonntag-2025-heatwave-wildfire-africa
+- id: isp-subhasa-2025-empathy-transformers
+  location: impact-scholars/subhasa-2025-empathy-transformers
+- id: isp-yildiz-2025-semantic-visual-cortex
+  location: impact-scholars/yildiz-2025-semantic-visual-cortex
+- id: isp-yousif-2025-aging-decision-connectivity
+  location: impact-scholars/yousif-2025-aging-decision-connectivity
+- id: isp-zaboli-2025-dmn-decision-making
+  location: impact-scholars/zaboli-2025-dmn-decision-making
+- id: isp-zangila-2025-v1-rate-of-change
+  location: impact-scholars/zangila-2025-v1-rate-of-change
 - id: burned-area-argentina-patagonia
   location: impact-scholars/barrionuevo-2023-burned-area-patagonia
 - id: oceanic-oscillations-and-congo-river-basin-climatology
   location: impact-scholars/hartzell-2023-oceanic-oscillations-congo
+- id: isp-karapetian-2023-wildfires-angola
+  location: impact-scholars/karapetian-2023-wildfires-angola
 - id: land-cover-change-tropical-agriculture
   location: impact-scholars/oliveira-2023-landcover-tropical-agriculture
+- id: isp-passos-2023-enso-coffee
+  location: impact-scholars/passos-2023-enso-coffee
 - id: observing-ecco-model-vs-tide-gauges-affected-by-hurricane-maria
   location: impact-scholars/porteous-2023-ecco-tides-maria
 - id: cloud-ndvi-patterns-east-africa

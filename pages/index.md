@@ -25,10 +25,15 @@ Editions
 
 ## Browse by cohort
 
-::::{grid} 1 1 2 2
+::::{grid} 1 1 3 3
 
 :::{card} 2025 Edition
 :link: impact-scholars/impact-scholars-2025.md
+Neuroscience and climate science.
+:::
+
+:::{card} 2024 Edition
+:link: impact-scholars/impact-scholars-2024.md
 Neuroscience and climate science.
 :::
 
@@ -45,9 +50,8 @@ Latest papers
 
 ## From the 2025 edition
 
-::: {paper-cards}
-:subset: 2025
-:limit: 3
+:::{paper-cards}
+:papers: isp-karalasingham-2026-nmap-celegans, isp-yegarmina-2026-coupling-predict-choice, isp-lindner-2026-ouaga-urban-heat-drivers
 :::
 
 +++ {"kind": "justified", "class": "landing-join"}

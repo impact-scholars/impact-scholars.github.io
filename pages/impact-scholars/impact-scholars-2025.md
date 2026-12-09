@@ -7,6 +7,6 @@ description: Research publications from the 2025 Impact Scholars Program
 
 Featured research from scholars participating in our 2025 program.
 
-::: {paper-cards}
-:subset: 2025
+:::{paper-cards}
+:edition: isp-micropublication-2025
 :::

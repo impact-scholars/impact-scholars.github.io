@@ -1,6 +1,8 @@
 {
   "name": "impact-scholars-gallery",
+  "private": true,
   "dependencies": {
-    "js-yaml": "^4.1.1"
+    "js-yaml": "^4.1.0",
+    "mystmd": "^1.15.0"
   }
 }
