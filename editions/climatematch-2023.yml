@@ -1,0 +1,16 @@
+version: 1
+
+project:
+  subject: Micropublication
+  venue: Climatematch Impact Scholars Program 2023-2024
+  license: CC-BY-4.0
+  open_access: true
+  funding:
+    awards:
+    - id: 80NSSC23K0835
+      name: An Open, Community Supported, Accessible Summer School for Climate Science
+      sources:
+      - name: National Aeronautics and Space Administration
+        ror: 027ka1x80
+  options:
+    kind: Reconstructed paper
