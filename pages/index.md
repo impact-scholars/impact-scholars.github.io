@@ -34,7 +34,7 @@ Neuroscience and climate science.
 
 :::{card} 2024 Edition
 :link: impact-scholars/impact-scholars-2024.md
-Neuroscience, deep learning and climate science.
+Neuroscience and climate science.
 :::
 
 :::{card} 2023 Edition
@@ -50,39 +50,9 @@ Latest papers
 
 ## From the 2025 edition
 
-::::{grid} 1 1 2 3
-
-:::{card}
-:header: Neuro-Modulating Architecture Priors (NMAP) for Context-Dependent Reconfiguration of Locomotory Circuits in Caenorhabditis elegans
-:footer: DOI: 10.5281/zenodo.20606461
-:link: https://impact-scholars.github.io/karalasingham-2026-nmap-celegans/
-
-![Neuro-Modulating Architecture Priors (NMAP) for Context-Dependent Reconfiguration of Locomotory Circuits in Caenorhabditis elegans](https://raw.githubusercontent.com/impact-scholars/karalasingham-2026-nmap-celegans/HEAD/thumbnails/thumbnail.png)
-
-neuromodulation | C. elegans | locomotion | neural circuit architectural priors | reinforcement learning | gait switching | central pattern generator
+:::{paper-cards}
+:papers: isp-karalasingham-2026-nmap-celegans, isp-yegarmina-2026-coupling-predict-choice, isp-lindner-2026-ouaga-urban-heat-drivers
 :::
-
-:::{card}
-:header: Bilateral hemispheric coupling is widespread but does not strictly predict choice encoding across the mouse brain
-:footer: DOI: 10.5281/zenodo.20713882
-:link: https://impact-scholars.github.io/yegarmina-2026-coupling-predict-choice/
-
-![Bilateral hemispheric coupling is widespread but does not strictly predict choice encoding across the mouse brain](https://raw.githubusercontent.com/impact-scholars/yegarmina-2026-coupling-predict-choice/HEAD/thumbnails/thumbnail.png)
-
-Canonical Correlation Analysis (CCA) | International Brain Laboratory (IBL) | Interhemispheric coupling | Decision-specific lateralization
-:::
-
-:::{card}
-:header: Low Built-Up Density Emerges as a Key Driver of Heat Extremes over the Sahel
-:footer: DOI: 10.5281/zenodo.20606263
-:link: https://impact-scholars.github.io/lindner-2026-ouaga-urban-heat-drivers/
-
-![Low Built-Up Density Emerges as a Key Driver of Heat Extremes over the Sahel](https://raw.githubusercontent.com/impact-scholars/lindner-2026-ouaga-urban-heat-drivers/HEAD/thumbnails/thumbnail.png)
-
-urban heat island | machine learning | causal inference | remote sensing
-:::
-
-::::
 
 +++ {"kind": "justified", "class": "landing-join"}
 

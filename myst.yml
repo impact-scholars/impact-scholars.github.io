@@ -14,7 +14,7 @@ project:
     spec: https://mystmd.org/spec
 
   plugins:
-  - https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/94221897abe3663a81f2e44c492807012b657e7b/plugins/gallery.mjs
+  - https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/f962bbca9ee308bf2fa3268ab643ff00e0ddf082/plugins/gallery.mjs
   toc:
   - title: Home
     file: pages/index.md

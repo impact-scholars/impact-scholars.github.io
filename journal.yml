@@ -7,7 +7,8 @@ id_pattern: "^(isp-[a-z0-9-]+-\\d{4}-[a-z0-9-]+|isp-2026-longitudinal-subtyping-
 typst_template: https://github.com/impact-scholars/isp-lapreprint-typst/archive/90f33b3ac18f4aa9b9adc7ebf40bdfe8ccbbb451.zip
 
 preview:
-  provider: artifact
+  provider: cloudflare
+  project_name: impact-scholars
 
 zenodo:
   community: neuromatch
