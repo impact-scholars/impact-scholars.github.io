@@ -1,0 +1,46 @@
+# The papers listed on the journal website. Each location is the paper's repository on GitHub.
+# https://scholar.nexus/oaktree-sapling/reference/files#file-registry
+# The 2025 cohort (edition isp-micropublication-2025).
+- id: isp-2026-longitudinal-subtyping-ppmi
+  location: impact-scholars/2026-longitudinal-subtyping-ppmi
+- id: isp-2026-teacher-residuals-recovery
+  location: impact-scholars/2026-teacher-residuals-recovery
+- id: isp-geetha-2026-pd-connectivity-analysis
+  location: impact-scholars/geetha-2026-pd-connectivity-analysis
+- id: isp-karalasingham-2026-nmap-celegans
+  location: impact-scholars/karalasingham-2026-nmap-celegans
+- id: isp-lai-2026-perceptualhmm
+  location: impact-scholars/lai-2026-perceptualhmm
+- id: isp-lindner-2026-ouaga-urban-heat-drivers
+  location: impact-scholars/lindner-2026-ouaga-urban-heat-drivers
+- id: isp-madrid-carvajal-2026-reward-shapes-geometry
+  location: impact-scholars/madrid-carvajal-2026-reward-shapes-geometry
+- id: isp-micropublication-decisive-times
+  location: impact-scholars/suheylgulenc-2026-brainwide-intrinsic-timescales
+- id: isp-tahiri-2026-working-memory-model
+  location: impact-scholars/tahiri-2026-working-memory-model
+- id: isp-vega-jacome-2026-peru-compound-extremes
+  location: impact-scholars/vega-jacome-2026-peru-compound-extremes
+- id: isp-yegarmina-2026-coupling-predict-choice
+  location: impact-scholars/yegarmina-2026-coupling-predict-choice
+- id: isp-yilmaz-2026-connectivity-memory-load
+  location: impact-scholars/yilmaz-2026-connectivity-memory-load
+# The Climatematch 2023 cohort, still built by the old system.
+- id: burned-area-argentina-patagonia
+  location: impact-scholars/barrionuevo-2023-burned-area-patagonia
+- id: oceanic-oscillations-and-congo-river-basin-climatology
+  location: impact-scholars/hartzell-2023-oceanic-oscillations-congo
+- id: land-cover-change-tropical-agriculture
+  location: impact-scholars/oliveira-2023-landcover-tropical-agriculture
+- id: observing-ecco-model-vs-tide-gauges-affected-by-hurricane-maria
+  location: impact-scholars/porteous-2023-ecco-tides-maria
+- id: cloud-ndvi-patterns-east-africa
+  location: impact-scholars/pozo-2023-cloud-ndvi-eastafrica
+- id: enso-upwelling-northwest-africa
+  location: impact-scholars/ray-2023-enso-upwelling-africa
+- id: enso-climate-pacific-region
+  location: impact-scholars/shree-2023-enso-climate-pacific
+- id: precipitation-extreme-events-india
+  location: impact-scholars/thomas-2023-precipitation-extremes-india
+- id: enso-iod-monsoon-indonesia-australia
+  location: impact-scholars/yang-2023-enso-iod-monsoon

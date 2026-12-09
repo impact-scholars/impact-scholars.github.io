@@ -1,0 +1,28 @@
+version: 1
+
+# The ISP look, applied to the website and to every paper's site and PDF.
+# A file path here starts at the journal repo root, as in brand/logo.svg.
+# https://scholar.nexus/oaktree-sapling/guide/branding
+site:
+  options:
+    logo_text: neuromatch ISP
+    logo: brand/logo.svg
+    logo_dark: brand/logo-white.svg
+    favicon: brand/logo.svg
+    # Where the logo links; a full https URL (a relative one resolves against the domain root).
+    logo_url: https://impact-scholars.github.io/
+    style: brand/custom.css
+  # The header links and the sidebar footer the old nexus.yml gave every paper. A part is read
+  # from the paper's own folder, where the journal's files are not, so it is a URL here.
+  nav:
+  - title: Gallery
+    url: https://impact-scholars.github.io
+  - title: ISP
+    url: https://impact-scholars.github.io/impact-scholars/
+  parts:
+    primary_sidebar_footer: https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.1.0/static/parts/sidebar-footer.md
+project:
+  options:
+    # The mark on each PDF's first page. The ISP template's own default is this same file.
+    # https://scholar.nexus/oaktree-sapling/guide/branding#pdf-logo
+    logo: brand/logo-watermark.svg

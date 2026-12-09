@@ -1,0 +1,13 @@
+version: 1
+
+# The 2025-2026 cohort (papers published in 2026). Ported from
+# impact-scholars/isp-actions-config isp-micropublication-2025.yml, without its `extends:` and
+# `exports:`: oak supplies the base config and the typst export, and journal.yml the template.
+# https://scholar.nexus/oaktree-sapling/reference/files#file-editions
+project:
+  subject: Micropublication
+  venue: Neuromatch Impact Scholars Program 2025
+  license: CC-BY-4.0
+  open_access: true
+  funding: |
+    Impact Scholars Program
