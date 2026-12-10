@@ -17,12 +17,11 @@ You can use oak's guide to [your paper repository](https://scholar.nexus/oaktree
 |---|---|
 | Title | `title` in `myst.yml` |
 | Authors | `authors` in `myst.yml`, one entry for each member of the group |
+| Author roles | `roles` under each author in `myst.yml`, using the [CRediT role names](https://mystmd.org/guide/authorship#credit-roles) |
 | Abstract | `abstract:` in the frontmatter of `index.md` |
 | Keywords | `keywords` in `myst.yml` |
 | References | `bib.bib`, cited in the text as `[@key]` |
 | Thumbnail | `thumbnails/thumbnail.png`, the picture shown beside your paper in this gallery |
-
-List what each author did under their `roles`, using the [CRediT](https://credit.niso.org/) role names, such as `conceptualization` or `writing - original draft`. [MyST's author fields](https://mystmd.org/guide/frontmatter#frontmatter-authors) lists the accepted names.
 
 ## Writing in MyST
 
